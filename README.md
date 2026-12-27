@@ -68,4 +68,4 @@ bleiben erhalten.
 - Kampagne, Tutorial, Szenarien, freies Spiel, Karteneditor und die Herausforderung der Woche
 - Mehrspieler online ohne Portweiterleitung, 2D- und 3D-Ausgabe spielen gemeinsam
 
-Musik- und Modell-Quellen (CC0: OpenGameArt, KayKit, Quaternius) und Schrift (DejaVu) sind in den Paketen vermerkt.
+Musik- und Modell-Quellen (CC0: OpenGameArt, Quaternius) und Schriften (DejaVu, Almendra, Pixelify Sans, Jacquard 24) sind in den Paketen vermerkt.
