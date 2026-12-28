@@ -58,6 +58,10 @@ bleiben erhalten.
   <img src="bilder/bild_abend3d.jpg" width="49%" alt="Abend in 3D: Fenster und Fackeln leuchten">
   <img src="bilder/bild_herbst3d.jpg" width="49%" alt="Herbstmorgen in 3D: buntes Laub über Markt und Fachwerk">
 </p>
+<p align="center">
+  <img src="bilder/bild_gebirge3d.jpg" width="49%" alt="Gebirge in 3D: geschichtete Felswände über dem Fluss, Schnee auf den Gipfeln">
+  <img src="bilder/bild_kueste3d.jpg" width="49%" alt="Küste in 3D: Sandbank und Palmenstrand vor dem tiefen Meer">
+</p>
 
 <p align="center">
   <img src="bilder/bild_spiel3d.jpg" width="49%" alt="Spielbildschirm in 3D: Baumenü links, Stadtübersicht und Chronik rechts">
