@@ -51,7 +51,7 @@ bleiben erhalten.
 ## Einblicke
 
 <p align="center">
-  <img src="bilder/bild_markt.jpg" width="49%" alt="Kirche, Stadtmauer und Tor im Frühling (2D)">
+  <img src="bilder/bild_markt.jpg" width="49%" alt="Frühlingsabend: Fenster und Fackeln leuchten rund um die Kirche (2D)">
   <img src="bilder/bild_winter.jpg" width="49%" alt="Winter: Schnee auf den Dächern, der Fluss friert zu (2D)">
 </p>
 <p align="center">
