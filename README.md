@@ -59,13 +59,21 @@ bleiben erhalten.
   <img src="bilder/bild_herbst3d.jpg" width="49%" alt="Herbstmorgen in 3D: buntes Laub über Markt und Fachwerk">
 </p>
 
+<p align="center">
+  <img src="bilder/bild_spiel3d.jpg" width="49%" alt="Spielbildschirm in 3D: Baumenü links, Stadtübersicht und Chronik rechts">
+  <img src="bilder/bild_familien.jpg" width="49%" alt="Fenster Rat und Familien mit der Meinung jeder Familie (2D)">
+</p>
+
 ## Was steckt drin?
 
 - Produktionsketten mit Trägern, Eseln und Lagern – vom Holzfäller bis zur Münzpräge
 - Siedler mit Bedürfnissen, Krankheiten, Laune und eigenem Tagesablauf
-- Familien, Stadtrat, Ämter, Edikte und Intrigen
+- Familien mit eigener Meinung und Bitten, Stadtrat, Ämter, Edikte und Intrigen
+- Ein gesprochener Berater am Hof: liest Einleitungen und Briefe vor und warnt, wenn der Stadt etwas fehlt (abschaltbar)
 - Räuber, Belagerungen, Stadtmauern und Truppen
 - Kampagne, Tutorial, Szenarien, freies Spiel, Karteneditor und die Herausforderung der Woche
 - Mehrspieler online ohne Portweiterleitung, 2D- und 3D-Ausgabe spielen gemeinsam
 
-Musik- und Modell-Quellen (CC0: OpenGameArt, Quaternius) und Schriften (DejaVu, Almendra, Pixelify Sans, Jacquard 24) sind in den Paketen vermerkt.
+Musik- und Modell-Quellen (CC0: OpenGameArt, Quaternius) und Schriften (Overlock, Almendra, Jersey 10, Jacquard 24, DejaVu) sind in den Paketen vermerkt.
+
+Stimme des Beraters: **Built with Fish Audio** (Fish Audio Community License, liegt den Paketen bei). Die Stimme ist erfunden und keiner echten Person nachgebildet.
